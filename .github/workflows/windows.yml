@@ -1,0 +1,25 @@
+name: Windows build
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Test engine
+        run: cargo test --lib
+      - name: Check all targets
+        run: cargo check --all-targets
+      - name: Build native GUI
+        run: cargo build --release --bin audiosync
+      - name: Package executable
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist/bin | Out-Null
+          Copy-Item target/release/audiosync.exe dist/AudioSync.exe
+          Copy-Item README.md,THIRD_PARTY.md dist/
+          Copy-Item bin/README.txt dist/bin/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AudioSync-Windows-x64
+          path: dist/

@@ -1,0 +1,3 @@
+# Dependencies
+
+AudioSync uses eframe/egui (MIT or Apache-2.0), RustFFT (MIT or Apache-2.0), Rayon (MIT or Apache-2.0), rfd (MIT), serde and serde_json (MIT or Apache-2.0), plus their transitive dependencies. See the resolved crates' license files when distributing builds. This source package does not include third-party binaries. FFmpeg and FFprobe are external tools; their licenses depend on the chosen build (LGPL/GPL and possible other components). Do not redistribute arbitrary FFmpeg binaries without their required license notices and source availability. FFmpeg project: https://ffmpeg.org/.

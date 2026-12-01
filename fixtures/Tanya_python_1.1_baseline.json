@@ -1,0 +1,300 @@
+{
+  "mode": "dub_transfer",
+  "tracks": {
+    "reference_japanese": {
+      "path": "[Judas] Saga of Tanya the Evil Movie (12).mkv",
+      "index": 0,
+      "label": "#0 | jpn | opus | 2ch | [Judas] JAP 5.1 (Opus 192Kbps)",
+      "duration": 5906.23583
+    },
+    "source_japanese": {
+      "path": "[Judas] Saga of Tanya the Evil Movie (12).mkv",
+      "index": 2,
+      "label": "#2 | jpn | opus | 2ch | Japanese",
+      "duration": 5906.23583
+    },
+    "source_dub": {
+      "path": "[Judas] Saga of Tanya the Evil Movie (12).mkv",
+      "index": 1,
+      "label": "#1 | eng | opus | 2ch | English",
+      "duration": 5906.23583
+    }
+  },
+  "settings": {
+    "search": 10,
+    "windows": 12,
+    "seconds": 16
+  },
+  "comparisons": {
+    "Reference JP ← Source JP": {
+      "samples": [
+        {
+          "time": 10.3,
+          "delay_ms": 927.431911787858,
+          "correlation": 0.8421265957030715,
+          "peak_ratio": 2.6016803105379376,
+          "feature": "mid"
+        },
+        {
+          "time": 543.876,
+          "delay_ms": 928.3853613589752,
+          "correlation": 0.9341525756018395,
+          "peak_ratio": 18.19253807097569,
+          "feature": "mid"
+        },
+        {
+          "time": 1077.452,
+          "delay_ms": 928.4193249064607,
+          "correlation": 0.8475454674429967,
+          "peak_ratio": 15.6767122327133,
+          "feature": "mid"
+        },
+        {
+          "time": 1611.028,
+          "delay_ms": 928.4090874240753,
+          "correlation": 0.772853604840557,
+          "peak_ratio": 14.38089907319833,
+          "feature": "mid"
+        },
+        {
+          "time": 2144.604,
+          "delay_ms": 927.370082117509,
+          "correlation": 0.9200734984285117,
+          "peak_ratio": 29.714606375011044,
+          "feature": "mid"
+        },
+        {
+          "time": 2678.18,
+          "delay_ms": 927.4231019153447,
+          "correlation": 0.7853802709307066,
+          "peak_ratio": 7.640438552781783,
+          "feature": "mid"
+        },
+        {
+          "time": 3211.756,
+          "delay_ms": 929.043533950754,
+          "correlation": 0.8301204618667448,
+          "peak_ratio": 12.66707929330348,
+          "feature": "mid"
+        },
+        {
+          "time": 3745.332,
+          "delay_ms": 929.0509540947518,
+          "correlation": 0.8627773717395417,
+          "peak_ratio": 4.326343925608993,
+          "feature": "mid"
+        },
+        {
+          "time": 4278.908,
+          "delay_ms": 929.0628192147956,
+          "correlation": 0.7730608308348775,
+          "peak_ratio": 11.966388227393502,
+          "feature": "mid"
+        },
+        {
+          "time": 4812.484,
+          "delay_ms": 929.0473157261001,
+          "correlation": 0.8216689728004554,
+          "peak_ratio": 11.132352465532247,
+          "feature": "mid"
+        },
+        {
+          "time": 5346.06,
+          "delay_ms": 929.0884630550238,
+          "correlation": 0.7041924833792103,
+          "peak_ratio": 12.161733660230258,
+          "feature": "mid"
+        },
+        {
+          "time": 5879.636,
+          "delay_ms": 929.1165011793634,
+          "correlation": 0.663675249716667,
+          "peak_ratio": 2.713611718538766,
+          "feature": "mid"
+        }
+      ],
+      "matched": 12,
+      "total": 12,
+      "delay_ms": 928.7314294286073,
+      "rounded_ms": 929,
+      "spread_ms": 1.7464190618543398,
+      "status": "consistent",
+      "drift_ms_per_hour": 0.9244247653932327
+    },
+    "Source JP ← Source Dub": {
+      "samples": [
+        {
+          "time": 10.3,
+          "delay_ms": 30.604308161956695,
+          "correlation": 0.6492321628694246,
+          "peak_ratio": 2.487806092879644,
+          "feature": "mid"
+        },
+        {
+          "time": 543.876,
+          "delay_ms": 30.61601159062377,
+          "correlation": 0.16538990096634065,
+          "peak_ratio": 5.658125402490372,
+          "feature": "mid"
+        },
+        {
+          "time": 1077.452,
+          "delay_ms": null
+        },
+        {
+          "time": 1611.028,
+          "delay_ms": 30.6202732232137,
+          "correlation": 0.7101939079384912,
+          "peak_ratio": 15.148422496971389,
+          "feature": "mid"
+        },
+        {
+          "time": 2144.604,
+          "delay_ms": null
+        },
+        {
+          "time": 2678.18,
+          "delay_ms": null
+        },
+        {
+          "time": 3211.756,
+          "delay_ms": 30.61739113938522,
+          "correlation": 0.5379074743620764,
+          "peak_ratio": 8.057344027789092,
+          "feature": "mid"
+        },
+        {
+          "time": 3745.332,
+          "delay_ms": 30.60231809385705,
+          "correlation": 0.39185939368850975,
+          "peak_ratio": 3.1569931714196295,
+          "feature": "mid"
+        },
+        {
+          "time": 4278.908,
+          "delay_ms": 30.63395367727928,
+          "correlation": 0.6943780787876734,
+          "peak_ratio": 9.824400475146806,
+          "feature": "mid"
+        },
+        {
+          "time": 4812.484,
+          "delay_ms": null
+        },
+        {
+          "time": 5346.06,
+          "delay_ms": null
+        },
+        {
+          "time": 5879.636,
+          "delay_ms": 30.595628910070616,
+          "correlation": 0.6842304212427514,
+          "peak_ratio": 2.321378352121198,
+          "feature": "mid"
+        }
+      ],
+      "matched": 7,
+      "total": 12,
+      "delay_ms": 30.61601159062377,
+      "rounded_ms": 31,
+      "spread_ms": 0.03832476720866396,
+      "status": "consistent",
+      "drift_ms_per_hour": -0.002938444475625214
+    },
+    "Reference JP ← Source Dub": {
+      "samples": [
+        {
+          "time": 10.3,
+          "delay_ms": 958.0190131729349,
+          "correlation": 0.8968184499389548,
+          "peak_ratio": 2.764549592100891,
+          "feature": "side"
+        },
+        {
+          "time": 543.876,
+          "delay_ms": 958.9988988986669,
+          "correlation": 0.7990327284087231,
+          "peak_ratio": 3.8615060320539167,
+          "feature": "side"
+        },
+        {
+          "time": 1077.452,
+          "delay_ms": null
+        },
+        {
+          "time": 1611.028,
+          "delay_ms": 959.0174300849661,
+          "correlation": 0.9619032943912408,
+          "peak_ratio": 10.197758329082538,
+          "feature": "side"
+        },
+        {
+          "time": 2144.604,
+          "delay_ms": 957.9812499225735,
+          "correlation": 0.954139489017926,
+          "peak_ratio": 4.850144276245631,
+          "feature": "side"
+        },
+        {
+          "time": 2678.18,
+          "delay_ms": 957.9989700562787,
+          "correlation": 0.9690860161017608,
+          "peak_ratio": 1.1984045806617714,
+          "feature": "side"
+        },
+        {
+          "time": 3211.756,
+          "delay_ms": 959.6614057994764,
+          "correlation": 0.9130016964441846,
+          "peak_ratio": 7.2187785007179555,
+          "feature": "side"
+        },
+        {
+          "time": 3745.332,
+          "delay_ms": 959.6641209872931,
+          "correlation": 0.5497897938558421,
+          "peak_ratio": 3.396950140331443,
+          "feature": "side"
+        },
+        {
+          "time": 4278.908,
+          "delay_ms": 959.6863601796333,
+          "correlation": 0.876766401923979,
+          "peak_ratio": 9.806113793868153,
+          "feature": "side"
+        },
+        {
+          "time": 4812.484,
+          "delay_ms": 959.6421038658125,
+          "correlation": 0.8369406190322386,
+          "peak_ratio": 5.716478044484076,
+          "feature": "side"
+        },
+        {
+          "time": 5346.06,
+          "delay_ms": 959.6700866001058,
+          "correlation": 0.7976129719121436,
+          "peak_ratio": 1.5837459184266118,
+          "feature": "side"
+        },
+        {
+          "time": 5879.636,
+          "delay_ms": 959.6865355211027,
+          "correlation": 0.9558529828100474,
+          "peak_ratio": 2.1220145187434483,
+          "feature": "mid"
+        }
+      ],
+      "matched": 11,
+      "total": 12,
+      "delay_ms": 959.6421038658125,
+      "rounded_ms": 960,
+      "spread_ms": 1.7052855985291444,
+      "status": "consistent",
+      "drift_ms_per_hour": 0.9961640146246391
+    }
+  },
+  "recommended_delay_ms": 959,
+  "reason": "Japanese-first estimate; direct dub verification agrees.",
+  "japanese_first_delay_ms": 959.347441019231
+}
